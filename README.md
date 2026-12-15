@@ -22,7 +22,7 @@ irrigation and season plan for one field.*
 
 | | |
 |---|---|
-| **Team** | Bassam Zafar (SP23-BAI-008) and Muhammad AbuBakar (SP23-BAI-028) |
+| **Team** | Bassam Zafar and Muhammad AbuBakar |
 | **Supervisor** | Ms. Zahida Walayat |
 | **Institution** | COMSATS University Islamabad — BS Artificial Intelligence, 2023–2027 |
 | **Stack** | Django REST Framework · PostgreSQL · React |
@@ -153,8 +153,8 @@ there is a single source of truth for running the system.
 
 ## Team and credits
 
-- **Bassam Zafar** — SP23-BAI-008, co-developer
-- **Muhammad AbuBakar** — SP23-BAI-028, co-developer
+- **Bassam Zafar** — co-developer
+- **Muhammad AbuBakar** — co-developer
 - **Supervisor:** Ms. Zahida Walayat
 - COMSATS University Islamabad, BS Artificial Intelligence (2023–2027)
 

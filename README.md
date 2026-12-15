@@ -26,7 +26,7 @@ irrigation and season plan for one field.*
 | **Supervisor** | Ms. Zahida Walayat |
 | **Institution** | COMSATS University Islamabad — BS Artificial Intelligence, 2023–2027 |
 | **Stack** | Django REST Framework · PostgreSQL · React |
-| **Backend tests** | 2,913 automated tests; CI green on the 12 December 2026 run |
+| **Backend tests** | 2,913 automated tests; CI green on the 12 December 2026 run (private main repository — not publicly verifiable from this showcase) |
 | **Main repository** | https://github.com/abubakar192m/YieldCraftPro (currently private — link may not open for visitors) |
 
 ## What it does
@@ -121,7 +121,7 @@ backend and frontend jobs both green on the 12 December 2026 run.
 
 ## Testing
 
-- 2,913 automated backend tests cover the decision modules (soil, crop
+- 2,913 automated backend tests (count from the private main repository's CI; not publicly verifiable here) cover the decision modules (soil, crop
   ranking, fertilizer optimisation, irrigation water balance, disease
   pipeline, market/profit calculations and the advisor).
 - CI runs the backend and frontend suites on the main repository and was

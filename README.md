@@ -11,7 +11,7 @@ voice advisor sit alongside the same field record.
 
 > **This repository is a showcase.** It contains documentation and
 > screenshots only — no application code. The code lives in the main
-> repository: **https://github.com/abubakar192m/YieldCraftPro**
+> repository: **https://github.com/abubakar192m/YieldCraftPro** (currently private — link may not open for visitors)
 
 ![Field overview](assets/screenshots/field-overview.png)
 
@@ -27,7 +27,7 @@ irrigation and season plan for one field.*
 | **Institution** | COMSATS University Islamabad — BS Artificial Intelligence, 2023–2027 |
 | **Stack** | Django REST Framework · PostgreSQL · React |
 | **Backend tests** | 2,913 automated tests; CI green on the 12 December 2026 run |
-| **Main repository** | https://github.com/abubakar192m/YieldCraftPro |
+| **Main repository** | https://github.com/abubakar192m/YieldCraftPro (currently private — link may not open for visitors) |
 
 ## What it does
 
@@ -132,7 +132,7 @@ backend and frontend jobs both green on the 12 December 2026 run.
 ## Running the project
 
 Setup instructions live with the code in the main repository:
-https://github.com/abubakar192m/YieldCraftPro
+https://github.com/abubakar192m/YieldCraftPro (currently private — link may not open for visitors)
 
 This showcase intentionally does not duplicate installation steps, so
 there is a single source of truth for running the system.

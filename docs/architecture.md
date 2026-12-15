@@ -2,7 +2,7 @@
 
 This note explains how the pieces fit together. It is a showcase summary;
 the implementation is in the main repository:
-https://github.com/abubakar192m/YieldCraftPro
+https://github.com/abubakar192m/YieldCraftPro (currently private — link may not open for visitors)
 
 ## Layers
 
